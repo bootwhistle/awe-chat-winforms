@@ -13,9 +13,10 @@ namespace WinFormsApp1
             // To customize application configuration such as set high DPI settings or default font,
             // see https://aka.ms/applicationconfiguration.
             ApplicationConfiguration.Initialize();
+            Application.Run(new LoginForm());
         }
 
-        public static byte[] sendMessage(byte[] messageBytes)
+        public static byte[] SendMessage(byte[] messageBytes)
         {
             const int bytesize = 1024 * 1024;
             try // Try connecting and send the message bytes  
